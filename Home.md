@@ -1,0 +1,47 @@
+Welcome to the hello_bmp280 wiki!
+
+# Hello BMP280
+
+This example demonstrates how to read temperature data from the BMP280 temperature sensor board.
+We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a sensor board to our target board (e.g., Raspbery Pi).
+
+## Hardware
+
+### Nerves target
+
+The example below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) as a target device but many other [Nerves targets](https://hexdocs.pm/nerves/targets.html) work as well.
+
+### Sensor board
+
+The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/) itself is so tiny that it might be difficult to handle but some electronics components manufactureres mount it on a [breakout board](https://en.wikipedia.org/wiki/Printed_circuit_board) for our convenience, which is what we look for. Do [Google search by "BMP280 breakout board"](https://www.google.com/search?q=bmp280+breakout+board) and you will find something like [Adafruit BMP280 Sensor](https://www.adafruit.com/product/2651).
+
+### Wiring
+
+Roughly speaking, there are typically two ways to hook up a sensor to our Nerves target.
+
+#### A: Pin header
+
+If you already have a [soldering iron](https://en.wikipedia.org/wiki/Soldering_iron) and enjoy using it, this is the go-to option. This option only requires a [pin header](https://en.wikipedia.org/wiki/Pin_header) abd a four [jumper wires](https://en.wikipedia.org/wiki/Jump_wire)
+
+[![](https://cdn-learn.adafruit.com/assets/assets/000/026/855/large1024/sensors_2651_kit_ORIG.jpg?1438369482)](https://learn.adafruit.com/adafruit-bmp280-barometric-pressure-plus-temperature-sensor-breakout/assembly)
+
+[![](https://cdn-shop.adafruit.com/970x728/1950-02.jpg)](https://www.adafruit.com/product/1950)
+
+#### B: Qwiic connectors etc
+
+Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or similar things, we can remove the need for the soldering. One tradeoff is that you need to get an extra board like [Qwiic HAT for Raspberry Pi](https://www.adafruit.com/product/4688) and special [Qwiic-compatible wires](https://www.adafruit.com/product/4399)
+
+[![](https://cdn-shop.adafruit.com/970x728/4688-00.jpg)](https://www.adafruit.com/product/4688)
+
+[![](https://cdn-shop.adafruit.com/970x728/4399-00.jpg)](https://www.adafruit.com/product/4399)
+
+## How to use this repository
+
+
+## Learn more
+
+* Official docs: https://hexdocs.pm/nerves/getting-started.html
+* Official website: https://nerves-project.org/
+* Forum: https://elixirforum.com/c/nerves-forum
+* Discussion Slack elixir-lang #nerves ([Invite](https://elixir-slackin.herokuapp.com/))
+* Source: https://github.com/nerves-project/nerves
