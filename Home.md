@@ -1,9 +1,7 @@
-Welcome to the hello_bmp280 wiki!
-
 # Hello BMP280
 
 This example demonstrates how to read temperature data from the BMP280 temperature sensor board.
-We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a sensor board to our target board (e.g., Raspbery Pi).
+We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a sensor board to our Nerves target such as Raspbery Pi.
 
 ## Hardware
 
@@ -11,9 +9,13 @@ We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a 
 
 The example below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) as a target device but many other [Nerves targets](https://hexdocs.pm/nerves/targets.html) work as well.
 
+![](https://www.raspberrypi.org/homepage-9df4b/static/7ee0b4ceafeccddd8aef917cc818990d/ae23f/9371b539-77d4-47f1-b89b-aa65b23c9833_RPI%2BZERO%2BW%2BANGLE%2B2%2BREFRESH_.jpg)
+
 ### Sensor board
 
 The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/) itself is so tiny that it might be difficult to handle but some electronics components manufactureres mount it on a [breakout board](https://en.wikipedia.org/wiki/Printed_circuit_board) for our convenience, which is what we look for. Do [Google search by "BMP280 breakout board"](https://www.google.com/search?q=bmp280+breakout+board) and you will find something like [Adafruit BMP280 Sensor](https://www.adafruit.com/product/2651).
+
+![](https://cdn-shop.adafruit.com/970x728/2651-07.jpg)
 
 ### Wiring
 
