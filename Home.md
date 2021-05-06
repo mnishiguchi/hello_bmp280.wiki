@@ -29,6 +29,15 @@ If you already have a [soldering iron](https://en.wikipedia.org/wiki/Soldering_i
 
 [![](https://cdn-shop.adafruit.com/970x728/1950-02.jpg)](https://www.adafruit.com/product/1950)
 
+[I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol uses 4 pins. It is confusing but different products may name the  pins differently.
+
+| Target (I2C controller) | Sensor (I2C peripheral) | Description                       |
+| ----------------------- | ----------------------- | --------------------------------- |
+| 3.3V                    | Vin                     | power                             |
+| GND                     | GND                     | common ground for power and logic |
+| I2C SDA (GPIO 2)        | SDA                     | I2C data                          |
+| I2C SCL (GPIO 3)        | SCL                     | I2C clock                         |
+
 #### B: Qwiic connectors etc
 
 Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or similar things, we can remove the need for the soldering. One tradeoff is that we need to get an extra board like [Qwiic HAT for Raspberry Pi](https://www.adafruit.com/product/4688) and special [Qwiic-compatible wires](https://www.adafruit.com/product/4399)
@@ -42,7 +51,7 @@ Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or si
 ### Go to the `hello_bmp280` directory
 
 ```shell
-cd path/to/hello_bmp280
+cd hello_bmp280
 ```
 
 ### Set up your build environment
@@ -60,7 +69,7 @@ export WIFI_SSID=your_wifi_name
 export WIFI_PSK=your_wifi_password
 ```
 
-### Get dependencies
+### Install dependencies
 
 ```shell
 mix deps.get
@@ -75,7 +84,7 @@ mix firmware
 ### burn firmware to an SD card
 
 ```shell
-mix burn
+mix firmware.burn
 ```
 
 ### Insert the SD card into your target board and power up
@@ -88,8 +97,8 @@ mix burn
 
 ## Learn more
 
-* Official docs: https://hexdocs.pm/nerves/getting-started.html
-* Official website: https://nerves-project.org/
-* Forum: https://elixirforum.com/c/nerves-forum
-* Discussion Slack elixir-lang #nerves ([Invite](https://elixir-slackin.herokuapp.com/))
-* Source: https://github.com/nerves-project/nerves
+- Official docs: https://hexdocs.pm/nerves/getting-started.html
+- Official website: https://nerves-project.org/
+- Forum: https://elixirforum.com/c/nerves-forum
+- Discussion Slack elixir-lang #nerves ([Invite](https://elixir-slackin.herokuapp.com/))
+- Source: https://github.com/nerves-project/nerves
