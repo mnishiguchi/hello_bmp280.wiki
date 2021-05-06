@@ -9,13 +9,13 @@ We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a 
 
 The example below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) as a target device but many other [Nerves targets](https://hexdocs.pm/nerves/targets.html) work as well.
 
-![](https://www.raspberrypi.org/homepage-9df4b/static/7ee0b4ceafeccddd8aef917cc818990d/ae23f/9371b539-77d4-47f1-b89b-aa65b23c9833_RPI%2BZERO%2BW%2BANGLE%2B2%2BREFRESH_.jpg)
+[![](https://www.raspberrypi.org/homepage-9df4b/static/7ee0b4ceafeccddd8aef917cc818990d/ae23f/9371b539-77d4-47f1-b89b-aa65b23c9833_RPI%2BZERO%2BW%2BANGLE%2B2%2BREFRESH_.jpg)](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 
 ### Sensor board
 
 The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/) itself is so tiny that it might be difficult to handle but some electronics components manufactureres mount it on a [breakout board](https://en.wikipedia.org/wiki/Printed_circuit_board) for our convenience, which is what we look for. Do [Google search by "BMP280 breakout board"](https://www.google.com/search?q=bmp280+breakout+board) and you will find something like [Adafruit BMP280 Sensor](https://www.adafruit.com/product/2651).
 
-![](https://cdn-shop.adafruit.com/970x728/2651-07.jpg)
+[![](https://cdn-shop.adafruit.com/970x728/2651-07.jpg)](https://www.adafruit.com/product/2651)
 
 ### Wiring
 
@@ -31,7 +31,7 @@ If you already have a [soldering iron](https://en.wikipedia.org/wiki/Soldering_i
 
 #### B: Qwiic connectors etc
 
-Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or similar things, we can remove the need for the soldering. One tradeoff is that you need to get an extra board like [Qwiic HAT for Raspberry Pi](https://www.adafruit.com/product/4688) and special [Qwiic-compatible wires](https://www.adafruit.com/product/4399)
+Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or similar things, we can remove the need for the soldering. One tradeoff is that we need to get an extra board like [Qwiic HAT for Raspberry Pi](https://www.adafruit.com/product/4688) and special [Qwiic-compatible wires](https://www.adafruit.com/product/4399)
 
 [![](https://cdn-shop.adafruit.com/970x728/4688-00.jpg)](https://www.adafruit.com/product/4688)
 
@@ -39,6 +39,52 @@ Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or si
 
 ## How to use this repository
 
+### Go to the `hello_bmp280` directory
+
+```shell
+cd path/to/hello_bmp280
+```
+
+### Set up your build environment
+
+Specify the [Nerves targets](https://hexdocs.pm/nerves/targets.html) hardware.
+
+```shell
+export MIX_TARGET=rpi0
+```
+
+Specify the WiFi name and password in order to hard-code WiFi credentials in the firmware
+
+```shell
+export WIFI_SSID=your_wifi_name
+export WIFI_PSK=your_wifi_password
+```
+
+### Get dependencies
+
+```shell
+mix deps.get
+```
+
+### build firmware
+
+```shell
+mix firmware
+```
+
+### burn firmware to an SD card
+
+```shell
+mix burn
+```
+
+### Insert the SD card into your target board and power up
+
+### Wait for the target board to finish booting
+
+### SSH into the target board
+
+![](https://user-images.githubusercontent.com/7563926/117230374-f3d97780-adea-11eb-8725-4f113a0e4815.png)
 
 ## Learn more
 
