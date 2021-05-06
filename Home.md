@@ -7,7 +7,7 @@ We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a 
 
 ### Nerves target
 
-The example below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) as a target device but many other [Nerves targets](https://hexdocs.pm/nerves/targets.html) work as well.
+The explanation below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) as a target device but many other [Nerves targets](https://hexdocs.pm/nerves/targets.html) work as well.
 
 [![](https://www.raspberrypi.org/homepage-9df4b/static/7ee0b4ceafeccddd8aef917cc818990d/ae23f/9371b539-77d4-47f1-b89b-aa65b23c9833_RPI%2BZERO%2BW%2BANGLE%2B2%2BREFRESH_.jpg)](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 
@@ -16,6 +16,9 @@ The example below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/pr
 The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/) itself is so tiny that it might be difficult to handle but some electronics components manufactureres mount it on a [breakout board](https://en.wikipedia.org/wiki/Printed_circuit_board) for our convenience, which is what we look for. Do [Google search by "BMP280 breakout board"](https://www.google.com/search?q=bmp280+breakout+board) and you will find something like [Adafruit BMP280 Sensor](https://www.adafruit.com/product/2651).
 
 [![](https://cdn-shop.adafruit.com/970x728/2651-07.jpg)](https://www.adafruit.com/product/2651)
+
+
+You can alternatively use [BME280](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/) or [BME680](https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors-bme680/).
 
 ### Wiring
 
@@ -48,13 +51,13 @@ Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or si
 
 ## How to use this repository
 
-### Go to the `hello_bmp280` directory
+#### Go to the `hello_bmp280` directory
 
 ```shell
 cd hello_bmp280
 ```
 
-### Set up your build environment
+#### Set up your build environment
 
 Specify the [Nerves targets](https://hexdocs.pm/nerves/targets.html) hardware.
 
@@ -69,29 +72,29 @@ export WIFI_SSID=your_wifi_name
 export WIFI_PSK=your_wifi_password
 ```
 
-### Install dependencies
+#### Install dependencies
 
 ```shell
 mix deps.get
 ```
 
-### build firmware
+#### build firmware
 
 ```shell
 mix firmware
 ```
 
-### burn firmware to an SD card
+#### burn firmware to an SD card
 
 ```shell
 mix firmware.burn
 ```
 
-### Insert the SD card into your target board and power up
+#### Insert the SD card into your target board and power up
 
-### Wait for the target board to finish booting
+#### Wait for the target board to finish booting
 
-### SSH into the target board
+#### SSH into the target board
 
 ```shell
 ssh nerves.local
