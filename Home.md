@@ -3,15 +3,13 @@
 This example demonstrates how to read temperature data from the BMP280 temperature sensor board.
 We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a sensor board to our Nerves target such as Raspbery Pi.
 
-## Hardware
-
-### Nerves target
+## Nerves target
 
 The explanation below assumes a [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) as a target device but many other [Nerves targets](https://hexdocs.pm/nerves/targets.html) work as well.
 
 [![](https://www.raspberrypi.org/homepage-9df4b/static/7ee0b4ceafeccddd8aef917cc818990d/ae23f/9371b539-77d4-47f1-b89b-aa65b23c9833_RPI%2BZERO%2BW%2BANGLE%2B2%2BREFRESH_.jpg)](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 
-### Sensor board
+## Sensor board
 
 The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/) itself is so tiny that it might be difficult to handle but some electronics components manufactureres mount it on a [breakout board](https://en.wikipedia.org/wiki/Printed_circuit_board) for our convenience, which is what we look for. Do [Google search by "BMP280 breakout board"](https://www.google.com/search?q=bmp280+breakout+board) and you will find something like [Adafruit BMP280 Sensor](https://www.adafruit.com/product/2651).
 
@@ -20,11 +18,11 @@ The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental
 
 You can alternatively use [BME280](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/) or [BME680](https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors-bme680/) since the [elixir-sensors/bmp280](https://github.com/elixir-sensors/bmp280) library supports them.
 
-### Wiring
+## Wiring
 
 Roughly speaking, there are typically two ways to hook up a sensor to our Nerves target.
 
-#### A: Pin header
+### A: Pin header
 
 If you already have a [soldering iron](https://en.wikipedia.org/wiki/Soldering_iron) and enjoy using it, this is the go-to option. This option only requires a [pin header](https://en.wikipedia.org/wiki/Pin_header) abd a four [jumper wires](https://en.wikipedia.org/wiki/Jump_wire)
 
@@ -41,7 +39,7 @@ If you already have a [soldering iron](https://en.wikipedia.org/wiki/Soldering_i
 | I2C SDA (GPIO 2)        | SDA                     | I2C data                          |
 | I2C SCL (GPIO 3)        | SCL                     | I2C clock                         |
 
-#### B: Qwiic connectors etc
+### B: Qwiic connectors etc
 
 Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or similar things, we can remove the need for the soldering. One tradeoff is that we need to get an extra board like [Qwiic HAT for Raspberry Pi](https://www.adafruit.com/product/4688) and special [Qwiic-compatible wires](https://www.adafruit.com/product/4399)
 
