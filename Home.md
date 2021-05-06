@@ -1,7 +1,7 @@
 # Hello BMP280
 
 This example demonstrates how to read temperature data from the BMP280 temperature sensor board.
-We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a sensor board to our Nerves target such as Raspbery Pi.
+We will use [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) protocol to connect a sensor board to our Nerves target device such as Raspbery Pi.
 
 ## Nerves target
 
@@ -49,6 +49,10 @@ Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or si
 
 ## How to use this repository
 
+Please see the main [Nerves installation
+docs](https://hexdocs.pm/nerves/installation.html) if you haven't used Nerves
+before.s
+
 ### Go to the `hello_bmp280` directory
 
 ```shell
@@ -72,29 +76,29 @@ export WIFI_PSK=your_wifi_password
 
 If you do not have WiFi available, you can alternatively connect the target board to your host machine (e.g., your laptop) using a USB cable.
 
-### Install dependencies
+**Install dependencies**
 
 ```shell
 mix deps.get
 ```
 
-### build firmware
+**build firmware**
 
 ```shell
 mix firmware
 ```
 
-### burn firmware to an SD card
+**burn firmware to an [SD card](https://en.wikipedia.org/wiki/SD_card)**
 
 ```shell
 mix firmware.burn
 ```
 
-### Insert the SD card into your target board and power up
+**Insert the SD card into your target board and power up**
 
-### Wait for the target board to finish booting
+**Wait for the target board to finish booting**
 
-### SSH into the target board
+**SSH into the target board**
 
 ```shell
 ssh nerves.local
