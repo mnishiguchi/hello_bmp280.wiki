@@ -51,13 +51,13 @@ Taking advantage of [Qwiic Connect System](https://www.sparkfun.com/qwiic) or si
 
 ## How to use this repository
 
-#### Go to the `hello_bmp280` directory
+### Go to the `hello_bmp280` directory
 
 ```shell
 cd hello_bmp280
 ```
 
-#### Set up your build environment
+### Set up your build environment
 
 Specify the [Nerves targets](https://hexdocs.pm/nerves/targets.html) hardware.
 
@@ -74,29 +74,29 @@ export WIFI_PSK=your_wifi_password
 
 If you do not have WiFi available, you can alternatively connect the target board to your host machine (e.g., your laptop) using a USB cable.
 
-#### Install dependencies
+### Install dependencies
 
 ```shell
 mix deps.get
 ```
 
-#### build firmware
+### build firmware
 
 ```shell
 mix firmware
 ```
 
-#### burn firmware to an SD card
+### burn firmware to an SD card
 
 ```shell
 mix firmware.burn
 ```
 
-#### Insert the SD card into your target board and power up
+### Insert the SD card into your target board and power up
 
-#### Wait for the target board to finish booting
+### Wait for the target board to finish booting
 
-#### SSH into the target board
+### SSH into the target board
 
 ```shell
 ssh nerves.local
