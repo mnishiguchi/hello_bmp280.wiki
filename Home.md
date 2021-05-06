@@ -18,7 +18,7 @@ The [Bosch BMP280 sensor](https://www.bosch-sensortec.com/products/environmental
 [![](https://cdn-shop.adafruit.com/970x728/2651-07.jpg)](https://www.adafruit.com/product/2651)
 
 
-You can alternatively use [BME280](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/) or [BME680](https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors-bme680/).
+You can alternatively use [BME280](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/) or [BME680](https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors-bme680/) since the [elixir-sensors/bmp280](https://github.com/elixir-sensors/bmp280) library supports them.
 
 ### Wiring
 
