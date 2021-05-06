@@ -72,6 +72,8 @@ export WIFI_SSID=your_wifi_name
 export WIFI_PSK=your_wifi_password
 ```
 
+If you do not have WiFi available, you can alternatively connect the target board to your host machine (e.g., your laptop) using a USB cable.
+
 #### Install dependencies
 
 ```shell
