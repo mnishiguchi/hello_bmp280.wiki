@@ -102,7 +102,7 @@ ssh nerves.local
 
 Once you shell into your target board, you can play around with the [elixir-sensors/bmp280](https://github.com/elixir-sensors/bmp280) library.
 
-![](https://user-images.githubusercontent.com/7563926/117230374-f3d97780-adea-11eb-8725-4f113a0e4815.png)
+![](https://user-images.githubusercontent.com/7563926/117234457-0bb4f980-adf3-11eb-8b2d-f3fa7afc71d2.png)
 
 ## Learn more
 
